@@ -1,5 +1,10 @@
 #[derive(Debug, Clone, PartialEq, Eq)]
-pub enum WidgetType { Window, Button, Label, BoxContainer }
+pub enum WidgetType {
+    Window,
+    Button,
+    Label,
+    BoxContainer,
+}
 
 pub struct GtkApplicationContext {
     pub app_id: String,
@@ -8,9 +13,14 @@ pub struct GtkApplicationContext {
 
 impl GtkApplicationContext {
     pub fn new(app_id: &str) -> Self {
-        Self { app_id: app_id.into(), is_running: true }
+        Self {
+            app_id: app_id.into(),
+            is_running: true,
+        }
     }
-    pub fn quit(&mut self) { self.is_running = false; }
+    pub fn quit(&mut self) {
+        self.is_running = false;
+    }
 }
 
 #[cfg(test)]
