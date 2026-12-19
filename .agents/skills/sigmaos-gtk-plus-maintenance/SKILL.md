@@ -1,6 +1,6 @@
 ---
 name: sigmaos-gtk-plus-maintenance
-description: Maintain SigmaOS-gtk-plus (system): SigmaOS GTK+ application suite - Bluetooth manager and media player
+description: "Maintain SigmaOS-gtk-plus (system): SigmaOS GTK+ application suite - Bluetooth manager and media player"
 ---
 
 # SigmaOS-gtk-plus Maintenance & Parity Skill
