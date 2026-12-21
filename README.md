@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 2 source file(s), ~203 non-empty LOC
 - **Tests:** none detected
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-gtk4`
+
+Thin scaffold/placeholder consolidated into SigmaOS-gtk4 (working implementation); repo archived (reversible via unarchive).
+
 ## Build & Test
 
 ```sh
