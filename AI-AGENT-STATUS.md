@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-gtk-plus
 - **Description:** SigmaOS GTK+ application suite - Bluetooth manager and media player
-- **Implementation:** Rust crate — 2 source file(s), ~203 LOC
+- **Implementation:** Rust — 2 source file(s), ~203 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 3
 - **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
