@@ -4,7 +4,7 @@ SigmaOS GTK+ application suite - Bluetooth manager and media player
 
 ## Overview
 
-`SigmaOS-gtk-plus` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-gtk-plus` — SigmaOS GTK+ application suite - Bluetooth manager and media player. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
