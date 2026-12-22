@@ -3,6 +3,6 @@ name = "sigmaos_gtk_plus"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS gtk-plus component"
+description = "SigmaOS GTK+ application suite - Bluetooth manager and media player"
 
 [dependencies]
