@@ -2,6 +2,7 @@
 name = "SigmaOS-gtk-plus"
 tier = 2
 description = "SigmaOS GTK+ application suite - Bluetooth manager and media player"
+language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['gtk-toolkit-bindings', 'event-loop-bridge', 'native-dialogs']
 upstream_inspirations = ['https://github.com/linuxmint/celluloid']
