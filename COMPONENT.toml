@@ -1,5 +1,5 @@
 [component]
-name = "SigmaOS-GTK-plus"
+name = "SigmaOS-gtk-plus"
 tier = 2
 description = "SigmaOS GTK+ application suite - Bluetooth manager and media player"
 license = "GPL-3.0-or-later"
