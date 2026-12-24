@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-gtk-plus` code, tests, manifests, or 
 |-------|-------|
 | **Name** | `SigmaOS-gtk-plus` |
 | **Kebab** | `gtk-plus` |
-| **Description** | SigmaOS GTK+ application suite - Bluetooth manager and media player |
+| **Description** | GTK+ application suite - Bluetooth manager and media player |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

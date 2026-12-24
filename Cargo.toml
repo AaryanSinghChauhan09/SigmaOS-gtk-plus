@@ -4,6 +4,6 @@ version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-gtk-plus"
-description = "SigmaOS GTK+ application suite - Bluetooth manager and media player"
+description = "GTK+ application suite - Bluetooth manager and media player"
 
 [dependencies]

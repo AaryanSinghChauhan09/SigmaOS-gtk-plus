@@ -1,6 +1,6 @@
 # SigmaOS-gtk-plus
 
-- **Description:** SigmaOS GTK+ application suite - Bluetooth manager and media player
+- **Description:** GTK+ application suite - Bluetooth manager and media player
 - **Language:** Rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~203 non-empty LOC
 - **Tests:** inline/unit tests detected

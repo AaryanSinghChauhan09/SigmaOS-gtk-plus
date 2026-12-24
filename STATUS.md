@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS GTK+ application suite - Bluetooth manager and media player
+- **Description:** GTK+ application suite - Bluetooth manager and media player
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-GTK-plus` · Version `0.1.0` · Kind `unknown` · Category `Desktop/UI`
 - **Declared Maturity:** `planned` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

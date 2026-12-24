@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-gtk-plus
-- **Description:** SigmaOS GTK+ application suite - Bluetooth manager and media player
+- **Description:** GTK+ application suite - Bluetooth manager and media player
 - **Implementation:** Rust — 2 source file(s), ~203 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 3

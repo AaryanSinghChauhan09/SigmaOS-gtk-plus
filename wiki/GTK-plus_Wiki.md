@@ -1,6 +1,6 @@
 # SigmaOS-gtk-plus Component Wiki
 
-SigmaOS GTK+ application suite - Bluetooth manager and media player
+GTK+ application suite - Bluetooth manager and media player
 
 ## Component contract
 
